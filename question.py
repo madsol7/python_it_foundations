@@ -19,3 +19,6 @@ with st.form("my_form"):
         st.write(f"Name: {name}")
         st.write(f"Age: {age}")
         st.write(f"Operating System:{choice}")
+#notes: name = mads is a variable - stores information
+#string "windows" - stores text
+#interger age=24 - stores a whole number
